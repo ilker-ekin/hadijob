@@ -18,7 +18,7 @@ Free, no sign-up, in English and Turkish.
   <img src=".github/assets/home.png" alt="HadiJob search: 6,970 jobs across Europe in a list with sponsorship scores, and the evidence for the selected job beside it" width="820">
 </picture>
 
-<!-- readme:stat-line:start -->**6,970 jobs** · **21 countries + Europe-wide remote** · **224 employers** · **4 government sponsor registers** · **updated twice a day**<!-- readme:stat-line:end -->
+<!-- readme:stat-line:start -->**6,614 jobs** · **21 countries + Europe-wide remote** · **224 employers** · **4 government sponsor registers** · **updated twice a day**<!-- readme:stat-line:end -->
 
 </div>
 
@@ -107,16 +107,16 @@ Scores are **likelihoods, not guarantees and not legal advice**. Always confirm 
 
 <!-- readme:live-table:start -->
 
-From the live data on 2026-11-25 (`metrics.json`):
+From the live data on 2026-12-21 (`metrics.json`):
 
 |                                 |                                                                                                       |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| Published jobs                  | **6,970** in 21 countries + 194 Europe-wide (DE 1,735 · GB 1,524 · NL 1,034 · IE 484 …)               |
-| Open jobs processed             | **19,405** from **226** job boards (Greenhouse 120 · Ashby 85 · Lever 21)                             |
-| Jobs with register evidence     | **NL 994 of 1,034 · GB 1,284 of 1,524 · IE 362 of 484 · DK 21 of 80**                                 |
-| Sponsor registers               | **13,087** IND · **121,468** UK · **9,430** Irish permit holders · **990** Danish certified companies |
+| Published jobs                  | **6,614** in 21 countries + 181 Europe-wide (DE 1,644 · GB 1,480 · NL 955 · FR 475 …)                 |
+| Open jobs processed             | **18,917** from **226** job boards (Greenhouse 120 · Ashby 85 · Lever 21)                             |
+| Jobs with register evidence     | **NL 917 of 955 · GB 1,215 of 1,480 · IE 343 of 468 · DK 20 of 76**                                   |
+| Sponsor registers               | **13,126** IND · **121,121** UK · **9,542** Irish permit holders · **990** Danish certified companies |
 | Employers with sponsor evidence | **167** of 224                                                                                        |
-| Duplicate postings folded       | **1,683** into 926 roles                                                                              |
+| Duplicate postings folded       | **1,776** into 956 roles                                                                              |
 
 <!-- readme:live-table:end -->
 
